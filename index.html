@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <!-- FavIcon -->
+    <link
+      rel="shortcut icon"
+      href="./Assets/Portfoli-Img.jpg"
+      type="image/x-icon"
+    />
+    <!-- Font Awesome  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Pacifico&family=Solway:wght@300;400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+  </head>
+  <body>
+    <!-- Header  -->
+    <header>
+      <nav>
+        <img src="./Assets/logo.png" alt="" />
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Skills</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <!-- Home section  -->
+    <section id="home">
+      <div class="home-content">
+        <h1 class="animate__animated animate__flash">I am Anna <span> steel</span></h1>
+        <p>
+          This is my proffessional Portfoli website to describe all detaild snd
+          wrok experience in web developmennt
+        </p>
+        <a href="./Assets/board_certificate.pdf">Download CV</a>
+      </div>
+      <div class="home-images">
+        <img src="./Assets/bg.png" alt="" class="img" id="background" />
+        <img src="./Assets/img.png" alt="" class="img" id="girl" />
+      </div>
+    </section>
+    <!-- about Section  -->
+    <section id="about">
+      <h1 class="main-head">About Me</h1>
+      <h4 class="sub-head">Introduction</h4>
+      <div class="about-container">
+        <div class="img-container">
+          <img data-aos="fade-down" src="./Assets/Skill.jpg" alt="" />
+        </div>
+        <div class="about-contents">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit
+            iure omnis id doloremque totam, laudantium neque ad veritatis quas
+            cumque at cum, beatae ea minus officia similique saepe corporis.
+            Unde!
+          </p>
+          <ul>
+            <li><i class="fa-solid fa-user"></i>Username</li>
+            <li><i class="fa-solid fa-phone"></i>1020304050</li>
+            <li><i class="fa-solid fa-envelope"></i>envelope</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- Skill section  -->
+    <div id="skills">
+      <h1 class="main-head" id="heading">Skills</h1>
+      <h4 class="sub-head">My Skills</h4>
+      <div class="skill-section">
+        <div class="graph-chart">
+          <!-- Html Bar -->
+          <div class="bars">
+            <h3>Html</h3>
+            <span>90%</span>
+            <div class="first"></div>
+            <div class="second"></div>
+          </div>
+           <div class="bars">
+            <h3>CSS</h3>
+            <span>80%</span>
+            <div class="first"></div>
+            <div class="second" id="css"></div>
+          </div>
+           <div class="bars">
+            <h3>Javascript</h3>
+            <span>90%</span>
+            <div class="first"></div>
+            <div class="second"></div>
+          </div>
+           <div class="bars">
+            <h3>React</h3>
+            <span>90%</span>
+            <div class="first"></div>
+            <div class="second"></div>
+          </div>
+           <div class="bars">
+            <h3>Angular</h3>
+            <span>90%</span>
+            <div class="first"></div>
+            <div class="second"></div>
+          </div>
+        </div>
+        <div class="img-skill">
+          <img src="./Assets/About.jpg" alt="" />
+        </div>
+      </div>
+    </div>
+    <!-- contact Section  -->
+    <section id="contact">
+      <h1 class="main-head">Contact</h1>
+      <h4 class="sub-head">My Contacts</h4>
+      <div class="icons">
+        <div class="icon-container"><a href="https://www.linkedin.com/in/n-muhammed-nehab/" target="_blank"><i class="fa-brands fa-linkedin"></i></a></div>
+        <div class="icon-container"><i class="fa-brands fa-github"></i></div>
+        <div class="icon-container"><i class="fa-solid fa-x"></i></div>
+        <div class="icon-container"><i class="fa-brands fa-facebook"></i></div>
+        <div class="icon-container"><i class="fa-brands fa-instagram"></i></div>
+        <div class="icon-container"><i class="fa-solid fa-envelope"></i></div>
+      </div>
+    </section>
+    <!-- Footer-->
+  </body>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+  AOS.init();
+</script>
+</html>
